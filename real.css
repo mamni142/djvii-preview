@@ -1006,3 +1006,10 @@
 .faq__item summary:focus-visible { outline: 1px solid #e2bd84; outline-offset: 4px; border-radius: 6px; }
 @media (max-width: 720px) { .faq__item summary { font-size: 19px; padding: 18px 2px; } .faq__item p { font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { .faq__item p { animation: none; } }
+/* more nights than fit on a phone: the tabs slide sideways */
+@media (max-width: 720px) {
+  .lt__tabs { justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin-inline: calc(var(--pad) * -1); padding: 4px var(--pad) 6px; scroll-snap-type: x proximity; }
+  .lt__tabs::-webkit-scrollbar { display: none; }
+  .lt__tab { flex: none; min-width: 0; padding: 9px 16px 10px; scroll-snap-align: start; }
+  .lt__tab span { overflow: visible; }
+}
